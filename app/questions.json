@@ -1,0 +1,439 @@
+{
+  "Math": {
+    "Easy": [
+      {"q": "2 + 2 = ?", "options": ["3", "4", "5", "6"], "a": "4"},
+      {"q": "5 - 3 = ?", "options": ["1", "2", "3", "4"], "a": "2"},
+      {"q": "3 + 4 = ?", "options": ["5", "6", "7", "8"], "a": "7"},
+      {"q": "10 - 6 = ?", "options": ["2", "3", "4", "5"], "a": "4"},
+      {"q": "1 + 6 = ?", "options": ["5", "6", "7", "8"], "a": "7"},
+      {"q": "7 - 2 = ?", "options": ["4", "5", "6", "7"], "a": "5"},
+      {"q": "9 + 1 = ?", "options": ["9", "10", "11", "12"], "a": "10"},
+      {"q": "8 - 3 = ?", "options": ["4", "5", "6", "7"], "a": "5"},
+      {"q": "6 + 2 = ?", "options": ["7", "8", "9", "10"], "a": "8"},
+      {"q": "4 + 5 = ?", "options": ["8", "9", "10", "11"], "a": "9"}
+    ],
+    "Medium": [
+      {"q": "What is 12 × 3?", "options": ["36", "34", "30", "40"], "a": "36"},
+      {"q": "What is the square root of 81?", "options": ["7", "8", "9", "10"], "a": "9"},
+      {"q": "What is 100 divided by 4?", "options": ["20", "25", "30", "40"], "a": "25"},
+      {"q": "Solve: 15 + (6 × 2)", "options": ["27", "33", "21", "36"], "a": "27"},
+      {"q": "What is 9 squared?", "options": ["81", "72", "90", "99"], "a": "81"},
+      {"q": "What is the next prime number after 7?", "options": ["8", "9", "10", "11"], "a": "11"},
+      {"q": "How many sides does a hexagon have?", "options": ["5", "6", "7", "8"], "a": "6"},
+      {"q": "What is the value of π (pi) up to two decimal places?", "options": ["3.12", "3.14", "3.16", "3.18"], "a": "3.14"},
+      {"q": "How many degrees are in a right angle?", "options": ["45", "90", "180", "360"], "a": "90"},
+      {"q": "What is the result of 5²?", "options": ["10", "20", "25", "30"], "a": "25"}
+    ],
+    "Hard": [
+      {
+        "q": "What is the value of x in the equation 2x + 3 = 11?",
+        "options": ["3", "4", "5", "6"],
+        "a": "4"
+      },
+      {
+        "q": "What is the cube root of 125?",
+        "options": ["4", "5", "6", "7"],
+        "a": "5"
+      },
+      {
+        "q": "If 5x = 45, what is x?",
+        "options": ["7", "8", "9", "10"],
+        "a": "9"
+      },
+      {
+        "q": "What is the perimeter of a square with side 12 cm?",
+        "options": ["24 cm", "36 cm", "48 cm", "60 cm"],
+        "a": "48 cm"
+      },
+      {
+        "q": "Simplify: (3² + 4²)",
+        "options": ["25", "18", "12", "35"],
+        "a": "25"
+      },
+      {
+        "q": "What is the area of a circle with radius 7 cm? (π = 3.14)",
+        "options": ["154", "143", "147", "158"],
+        "a": "153.86"
+      },
+      {
+        "q": "What is 20% of 250?",
+        "options": ["40", "45", "50", "55"],
+        "a": "50"
+      },
+      {
+        "q": "Solve: 3(x - 2) = 12",
+        "options": ["4", "5", "6", "7"],
+        "a": "6"
+      },
+      {
+        "q": "What is the value of 2³ × 3²?",
+        "options": ["36", "72", "48", "54"],
+        "a": "72"
+      },
+      {
+        "q": "A triangle has angles 50° and 60°. What is the third angle?",
+        "options": ["60°", "70°", "80°", "90°"],
+        "a": "70°"
+      }
+    ]
+  },
+  "Physics": {
+    "Easy": [
+     {
+        "q": "What force pulls objects toward the Earth?",
+        "options": ["Magnetism", "Gravity", "Friction", "Electricity"],
+        "a": "Gravity"
+      },
+      {
+        "q": "What is the main source of light for Earth?",
+        "options": ["Moon", "Bulbs", "Sun", "Stars"],
+        "a": "Sun"
+      },
+      {
+        "q": "Which material is a good conductor of electricity?",
+        "options": ["Wood", "Glass", "Plastic", "Copper"],
+        "a": "Copper"
+      },
+      {
+        "q": "Which state of matter is air?",
+        "options": ["Solid", "Liquid", "Gas", "Plasma"],
+        "a": "Gas"
+      },
+      {
+        "q": "What do magnets attract?",
+        "options": ["Wood", "Paper", "Plastic", "Iron"],
+        "a": "Iron"
+      },
+      {
+        "q": "Which instrument is used to see faraway stars?",
+        "options": ["Microscope", "Binoculars", "Telescope", "Periscope"],
+        "a": "Telescope"
+      },
+      {
+        "q": "Which planet has the strongest gravity?",
+        "options": ["Earth", "Mars", "Jupiter", "Venus"],
+        "a": "Jupiter"
+      },
+      {
+        "q": "Which of these is NOT a type of energy?",
+        "options": ["Kinetic", "Thermal", "Magnetic", "Vegetable"],
+        "a": "Vegetable"
+      },
+      {
+        "q": "What do we call the path of a planet around the sun?",
+        "options": ["Rotation", "Orbit", "Spin", "Curve"],
+        "a": "Orbit"
+      },
+      {
+        "q": "Which force slows down a rolling ball on the floor?",
+        "options": ["Gravity", "Thrust", "Friction", "Magnetism"],
+        "a": "Friction"
+      }
+    ],
+    "Medium": [
+      {"q": "What is the SI unit of force?", "options": ["Joule", "Watt", "Newton", "Pascal"], "a": "Newton"},
+      {"q": "What does a volt measure?", "options": ["Current", "Resistance", "Voltage", "Power"], "a": "Voltage"},
+      {"q": "What is the speed of light in vacuum?", "options": ["300 km/s", "3,000 km/s", "30,000 km/s", "300,000 km/s"], "a": "300,000 km/s"},
+      {"q": "Which gas is most abundant in the Earth's atmosphere?", "options": ["Oxygen", "Hydrogen", "Nitrogen", "Carbon Dioxide"], "a": "Nitrogen"},
+      {"q": "What energy transformation occurs in a battery?", "options": ["Electrical to chemical", "Chemical to electrical", "Thermal to light", "Kinetic to thermal"], "a": "Chemical to electrical"},
+      {"q": "Which simple machine is a ramp?", "options": ["Pulley", "Lever", "Inclined plane", "Screw"], "a": "Inclined plane"},
+      {"q": "Who formulated the laws of motion?", "options": ["Einstein", "Newton", "Galileo", "Tesla"], "a": "Newton"},
+      {"q": "What type of lens is used in a magnifying glass?", "options": ["Concave", "Convex", "Flat", "Mirror"], "a": "Convex"},
+      {"q": "Sound cannot travel through?", "options": ["Solid", "Liquid", "Gas", "Vacuum"], "a": "Vacuum"},
+      {"q": "What causes tides on Earth?", "options": ["Wind", "Sun", "Earth's spin", "Moon's gravity"], "a": "Moon's gravity"}
+    ],
+    "Hard": [
+      {
+        "q": "What is the SI unit of electric current?",
+        "options": ["Volt", "Watt", "Ampere", "Ohm"],
+        "a": "Ampere"
+      },
+      {
+        "q": "Which law states that force = mass × acceleration?",
+        "options": ["Newton's First", "Newton's Second", "Newton's Third", "Law of Gravitation"],
+        "a": "Newton's Second"
+      },
+      {
+        "q": "What is the resistance of a 10V circuit with 2A current?",
+        "options": ["5 Ohms", "10 Ohms", "15 Ohms", "20 Ohms"],
+        "a": "5 Ohms"
+      },
+      {
+        "q": "What type of wave is light?",
+        "options": ["Sound wave", "Transverse wave", "Longitudinal wave", "Mechanical wave"],
+        "a": "Transverse wave"
+      },
+      {
+        "q": "In which medium does sound travel fastest?",
+        "options": ["Air", "Water", "Vacuum", "Steel"],
+        "a": "Steel"
+      },
+      {
+        "q": "What is the formula for kinetic energy?",
+        "options": ["mv", "½mv²", "mgh", "F×d"],
+        "a": "½mv²"
+      },
+      {
+        "q": "Which color of light has the shortest wavelength?",
+        "options": ["Red", "Blue", "Green", "Violet"],
+        "a": "Violet"
+      },
+      {
+        "q": "What is the time period of a pendulum that completes 30 oscillations in 60 seconds?",
+        "options": ["0.5 s", "1 s", "2 s", "4 s"],
+        "a": "2 s"
+      },
+      {
+        "q": "Which subatomic particle has a negative charge?",
+        "options": ["Proton", "Neutron", "Electron", "Nucleus"],
+        "a": "Electron"
+      },
+      {
+        "q": "What does Ohm’s Law relate?",
+        "options": ["Power, resistance, charge", "Voltage, current, resistance", "Mass, force, acceleration", "Speed, distance, time"],
+        "a": "Voltage, current, resistance"
+      }
+    ]
+  },
+  "Philosophy": {
+    "Easy": [
+       {
+        "q": "Who said 'I think, therefore I am'?",
+        "options": ["Aristotle", "Socrates", "Descartes", "Plato"],
+        "a": "Descartes"
+      },
+      {
+        "q": "Which philosopher taught Plato?",
+        "options": ["Socrates", "Descartes", "Kant", "Nietzsche"],
+        "a": "Socrates"
+      },
+      {
+        "q": "Philosophy is the love of what?",
+        "options": ["Power", "Knowledge", "Art", "Food"],
+        "a": "Knowledge"
+      },
+      {
+        "q": "What branch of philosophy deals with right and wrong?",
+        "options": ["Metaphysics", "Epistemology", "Ethics", "Aesthetics"],
+        "a": "Ethics"
+      },
+      {
+        "q": "Who wrote 'The Republic'?",
+        "options": ["Plato", "Aristotle", "Kant", "Hume"],
+        "a": "Plato"
+      },
+      {
+        "q": "Which philosopher was forced to drink hemlock?",
+        "options": ["Socrates", "Plato", "Aristotle", "Zeno"],
+        "a": "Socrates"
+      },
+      {
+        "q": "Which branch of philosophy studies knowledge?",
+        "options": ["Ethics", "Epistemology", "Logic", "Ontology"],
+        "a": "Epistemology"
+      },
+      {
+        "q": "What is the study of reasoning and arguments?",
+        "options": ["Logic", "Ethics", "Aesthetics", "Politics"],
+        "a": "Logic"
+      },
+      {
+        "q": "Which philosopher is associated with the 'Allegory of the Cave'?",
+        "options": ["Plato", "Socrates", "Aristotle", "Kierkegaard"],
+        "a": "Plato"
+      },
+      {
+        "q": "Which term describes a love for wisdom?",
+        "options": ["Philanthropy", "Philosophy", "Phobia", "Psychology"],
+        "a": "Philosophy"
+      }
+    ],
+    "Medium": [
+      {"q": "Who is known for the quote 'I think, therefore I am'?", "options": ["Aristotle", "Socrates", "Descartes", "Plato"], "a": "Descartes"},
+      {"q": "Which philosopher wrote 'The Republic'?", "options": ["Plato", "Aristotle", "Nietzsche", "Locke"], "a": "Plato"},
+      {"q": "What is ethics concerned with?", "options": ["Logic", "Values and morals", "Beauty", "Space and time"], "a": "Values and morals"},
+      {"q": "Which branch of philosophy studies reality?", "options": ["Ethics", "Logic", "Metaphysics", "Aesthetics"], "a": "Metaphysics"},
+      {"q": "What does a nihilist believe in?", "options": ["Everything", "Nothing has meaning", "God only", "Science only"], "a": "Nothing has meaning"},
+      {"q": "What does 'epistemology' study?", "options": ["Time", "Knowledge", "Beauty", "Truth"], "a": "Knowledge"},
+      {"q": "Socrates was sentenced to death by drinking what?", "options": ["Wine", "Water", "Poison", "Hemlock"], "a": "Hemlock"},
+      {"q": "Who is considered Aristotle’s teacher?", "options": ["Plato", "Descartes", "Socrates", "Pythagoras"], "a": "Plato"},
+      {"q": "Utilitarianism values actions that maximize what?", "options": ["Justice", "Happiness", "Freedom", "Wealth"], "a": "Happiness"},
+      {"q": "Which philosopher emphasized the 'will to power'?", "options": ["Hume", "Nietzsche", "Kant", "Sartre"], "a": "Nietzsche"}
+    ],
+    "Hard": [
+       {
+        "q": "Which philosopher proposed the 'categorical imperative'?",
+        "options": ["Kant", "Hume", "Sartre", "Locke"],
+        "a": "Kant"
+      },
+      {
+        "q": "Which philosophical position denies the existence of objective reality?",
+        "options": ["Rationalism", "Skepticism", "Idealism", "Nihilism"],
+        "a": "Nihilism"
+      },
+      {
+        "q": "Who is known for the concept of the 'Ubermensch'?",
+        "options": ["Nietzsche", "Descartes", "Plato", "Kierkegaard"],
+        "a": "Nietzsche"
+      },
+      {
+        "q": "What does 'existentialism' primarily focus on?",
+        "options": ["Moral duty", "Human freedom and meaning", "Logical analysis", "Beauty and art"],
+        "a": "Human freedom and meaning"
+      },
+      {
+        "q": "Who authored 'Being and Time'?",
+        "options": ["Heidegger", "Camus", "Russell", "Popper"],
+        "a": "Heidegger"
+      },
+      {
+        "q": "What is Plato’s ideal form of government in 'The Republic'?",
+        "options": ["Democracy", "Monarchy", "Philosopher-king rule", "Anarchy"],
+        "a": "Philosopher-king rule"
+      },
+      {
+        "q": "In logic, what is a syllogism?",
+        "options": ["A type of moral claim", "A poetic argument", "A deductive argument", "A paradox"],
+        "a": "A deductive argument"
+      },
+      {
+        "q": "Which philosopher believed that 'man is condemned to be free'?",
+        "options": ["Sartre", "Heidegger", "Marx", "Russell"],
+        "a": "Sartre"
+      },
+      {
+        "q": "Which theory argues that knowledge comes primarily from experience?",
+        "options": ["Rationalism", "Idealism", "Empiricism", "Existentialism"],
+        "a": "Empiricism"
+      },
+      {
+        "q": "Who said, 'The unexamined life is not worth living'?",
+        "options": ["Socrates", "Plato", "Aristotle", "Kant"],
+        "a": "Socrates"
+      }
+    ]
+  },
+  "Science": {
+    "Easy": [
+      {
+        "q": "What do plants use to make food?",
+        "options": ["Oxygen", "Water", "Sunlight", "Carbon dioxide"],
+        "a": "Sunlight"
+      },
+      {
+        "q": "What part of the body pumps blood?",
+        "options": ["Lungs", "Brain", "Heart", "Liver"],
+        "a": "Heart"
+      },
+      {
+        "q": "Which planet is known as the Red Planet?",
+        "options": ["Earth", "Venus", "Mars", "Jupiter"],
+        "a": "Mars"
+      },
+      {
+        "q": "What is H2O commonly known as?",
+        "options": ["Salt", "Water", "Oxygen", "Hydrogen"],
+        "a": "Water"
+      },
+      {
+        "q": "Which sense is used to hear?",
+        "options": ["Eyes", "Nose", "Ears", "Skin"],
+        "a": "Ears"
+      },
+      {
+        "q": "Which gas do humans need to breathe?",
+        "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Hydrogen"],
+        "a": "Oxygen"
+      },
+      {
+        "q": "Which organ helps us digest food?",
+        "options": ["Lungs", "Heart", "Stomach", "Brain"],
+        "a": "Stomach"
+      },
+      {
+        "q": "What type of animal is a frog?",
+        "options": ["Fish", "Bird", "Amphibian", "Reptile"],
+        "a": "Amphibian"
+      },
+      {
+        "q": "What is the boiling point of water (in °C)?",
+        "options": ["50", "90", "100", "110"],
+        "a": "100"
+      },
+      {
+        "q": "How many legs does an insect have?",
+        "options": ["4", "6", "8", "10"],
+        "a": "6"
+      }
+    ],
+    "Medium": [
+      {"q": "What is the chemical symbol for water?", "options": ["O2", "H2", "CO2", "H2O"], "a": "H2O"},
+      {"q": "Which planet is known as the Red Planet?", "options": ["Earth", "Mars", "Venus", "Jupiter"], "a": "Mars"},
+      {"q": "What part of the plant conducts photosynthesis?", "options": ["Roots", "Stem", "Flowers", "Leaves"], "a": "Leaves"},
+      {"q": "What gas do humans need to breathe?", "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"], "a": "Oxygen"},
+      {"q": "Which organ pumps blood in the body?", "options": ["Lungs", "Brain", "Heart", "Liver"], "a": "Heart"},
+      {"q": "What type of animal is a frog?", "options": ["Mammal", "Reptile", "Amphibian", "Fish"], "a": "Amphibian"},
+      {"q": "What is the boiling point of water?", "options": ["100°C", "90°C", "80°C", "120°C"], "a": "100°C"},
+      {"q": "Which vitamin is produced by sunlight?", "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"], "a": "Vitamin D"},
+      {"q": "Which part of the cell contains DNA?", "options": ["Cytoplasm", "Nucleus", "Membrane", "Mitochondria"], "a": "Nucleus"},
+      {"q": "Which element do plants absorb for photosynthesis?", "options": ["Nitrogen", "Carbon dioxide", "Oxygen", "Hydrogen"], "a": "Carbon dioxide"}
+    ],
+    "Hard": [
+      {
+        "q": "What is the process of water changing from liquid to gas called?",
+        "options": ["Condensation", "Freezing", "Evaporation", "Melting"],
+        "a": "Evaporation"
+      },
+      {
+        "q": "What organelle is known as the 'powerhouse of the cell'?",
+        "options": ["Nucleus", "Mitochondria", "Ribosome", "Chloroplast"],
+        "a": "Mitochondria"
+      },
+      {
+        "q": "What is the chemical formula for table salt?",
+        "options": ["H2O", "NaCl", "CO2", "KCl"],
+        "a": "NaCl"
+      },
+      {
+        "q": "Which part of the atom has a positive charge?",
+        "options": ["Electron", "Neutron", "Proton", "Nucleus"],
+        "a": "Proton"
+      },
+      {
+        "q": "What planet has the most moons?",
+        "options": ["Earth", "Mars", "Jupiter", "Venus"],
+        "a": "Jupiter"
+      },
+      {
+        "q": "Which vitamin is produced when sunlight hits the skin?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin B12"],
+        "a": "Vitamin D"
+      },
+      {
+        "q": "What is the pH of a neutral substance like water?",
+        "options": ["3", "5", "7", "9"],
+        "a": "7"
+      },
+      {
+        "q": "What is Newton's Third Law of Motion?",
+        "options": [
+          "Force equals mass times acceleration",
+          "For every action, there is an equal and opposite reaction",
+          "An object stays at rest unless acted on",
+          "What goes up must come down"
+        ],
+        "a": "For every action, there is an equal and opposite reaction"
+      },
+      {
+        "q": "What layer of Earth do we live on?",
+        "options": ["Core", "Mantle", "Crust", "Outer core"],
+        "a": "Crust"
+      },
+      {
+        "q": "Which blood cells fight disease?",
+        "options": ["Red cells", "White cells", "Platelets", "Plasma"],
+        "a": "White cells"
+      }
+    ]
+  }
+}

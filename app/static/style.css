@@ -1,0 +1,29 @@
+body { 
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+  font-size: 1.4em; /* Increased text size by ~40% */
+}
+
+.container {
+  padding: 30px;
+  transform: scale(1.4); /* Scale up entire container */
+  transform-origin: top center;
+}
+
+button {
+  margin: 10px;
+  padding: 14px 28px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
